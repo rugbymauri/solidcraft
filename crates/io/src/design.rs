@@ -2357,6 +2357,22 @@ mod tests {
             let _ = fs::remove_dir_all(&root);
         }
 
+        /// A path may hold a line break, and each record gives its path's length: one new file whose
+        /// path reads as two records has another digest than those two new files.
+        #[cfg(unix)]
+        #[test]
+        fn a_path_with_a_line_break_is_one_record() {
+            let root = repo("line-break");
+            write(&root, "crates/kernel/a", "");
+            write(&root, "crates/kernel/b", "");
+            let two = build_script::evaluation_source(&root).expect("a digest");
+            fs::remove_file(root.join("crates/kernel/a")).unwrap();
+            fs::remove_file(root.join("crates/kernel/b")).unwrap();
+            write(&root, "crates/kernel/a 0\nuntracked crates/kernel/b", "");
+            assert_ne!(build_script::evaluation_source(&root).as_deref(), Some(two.as_str()), "one path is not two records");
+            let _ = fs::remove_dir_all(&root);
+        }
+
         /// The display crates derive plans, and plans are not cached: a change there keeps the model
         /// cache, while a change to a crate that computes the bodies moves it.
         #[test]

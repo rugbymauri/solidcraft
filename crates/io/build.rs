@@ -362,20 +362,21 @@ fn working_changes(root: &Path, digest: &mut Sha256) -> Option<()> {
                 continue;
             }
         }
-        // Each record names its length, so one file's bytes can never read as the next record.
+        // Each record gives the length of its path and of its content, so neither a file's bytes
+        // nor a path with a line break in it can ever read as the next record.
         match now {
             Some(bytes) => {
                 let code = hashed_content(&path, bytes);
-                digest.update(format!("working {path} {}\n", code.len()));
+                digest.update(format!("working {}:{path} {}\n", path.len(), code.len()));
                 digest.update(code);
             }
-            None => digest.update(format!("deleted {path}\n")),
+            None => digest.update(format!("deleted {}:{path}\n", path.len())),
         }
     }
     for file in untracked.split(|&b| b == 0).filter(|f| !f.is_empty()) {
         let path = String::from_utf8_lossy(file);
         let code = hashed_content(&path, std::fs::read(root.join(path.as_ref())).unwrap_or_default());
-        digest.update(format!("untracked {path} {}\n", code.len()));
+        digest.update(format!("untracked {}:{path} {}\n", path.len(), code.len()));
         digest.update(code);
     }
     Some(())
