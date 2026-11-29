@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="540" viewBox="0 0 1040 540">
+  <title>boundary-opposite-ends</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="1040" height="540" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 40 50)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">One cross curve meeting two sections at opposite ends</tspan></text>
+    <text transform="matrix(1 0 0 1 40 90)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">The curves, seen from above</tspan></text>
+    <line x1="200" y1="230" x2="400" y2="430" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <line x1="300" y1="430" x2="500" y2="430" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="100" y1="230" x2="300" y2="230" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="300" y1="430" x2="300" y2="230" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <circle cx="300" cy="430" r="5" fill="#000000"/>
+    <circle cx="300" cy="230" r="5" fill="#000000"/>
+    <circle cx="400" cy="430" r="5" fill="#555555"/>
+    <circle cx="200" cy="230" r="5" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 445 458)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">section 1</tspan></text>
+    <text transform="matrix(1 0 0 1 100 214)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">section 2</tspan></text>
+    <text transform="matrix(1 0 0 1 310 265)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">cross curve</tspan></text>
+    <text transform="matrix(1 0 0 1 196 458)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">crossing at s = 0</tspan></text>
+    <text transform="matrix(1 0 0 1 306 214)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">crossing at s = 1</tspan></text>
+    <text transform="matrix(1 0 0 1 380 458)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">s = 0.5</tspan></text>
+    <text transform="matrix(1 0 0 1 182 214)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">s = 0.5</tspan></text>
+    <text transform="matrix(1 0 0 1 412 372)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">surface&apos;s middle curve,</tspan></text>
+    <text transform="matrix(1 0 0 1 412 388)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">placed at the mean s = 0.5</tspan></text>
+    <text transform="matrix(1 0 0 1 600 90)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">Where each crossing needs the shared u</tspan></text>
+    <text transform="matrix(1 0 0 1 640 192)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">section 1: its crossing at s = 0 needs u = 0</tspan></text>
+    <line x1="640" y1="210" x2="940" y2="210" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 636 232)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <text transform="matrix(1 0 0 1 936 232)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">1</tspan></text>
+    <circle cx="640" cy="210" r="5" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 640 302)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">section 2: its crossing at s = 1 needs u = 1</tspan></text>
+    <line x1="640" y1="320" x2="940" y2="320" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 636 342)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <text transform="matrix(1 0 0 1 936 342)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">1</tspan></text>
+    <circle cx="940" cy="320" r="5" fill="#000000"/>
+    <line x1="790" y1="198" x2="790" y2="242" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <line x1="790" y1="308" x2="790" y2="352" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <text transform="matrix(1 0 0 1 796 238)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.5</tspan></text>
+    <text transform="matrix(1 0 0 1 796 348)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.5</tspan></text>
+    <text transform="matrix(1 0 0 1 690 372)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the mean, u = 0.5, meets neither crossing</tspan></text>
+    <text transform="matrix(1 0 0 1 600 420)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">Each section&apos;s ends stay at u = 0 and u = 1, so no placement puts</tspan></text>
+    <text transform="matrix(1 0 0 1 600 436)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">both crossings at one u. Turning one section round instead makes</tspan></text>
+    <text transform="matrix(1 0 0 1 600 452)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">every line across the patch pass through one point (a bow tie).</tspan></text>
+    <text transform="matrix(1 0 0 1 600 476)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">So the network is refused, naming the cross curve.</tspan></text>
+  </g>
+</svg>
