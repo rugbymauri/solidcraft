@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="460" viewBox="0 0 800 460">
+  <title>coil-across-the-axis</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">A profile across the axis is pinched, not a solid</tspan></text>
+    <text transform="matrix(1 0 0 1 30 80)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">The profile, on a plane through the axis</tspan></text>
+    <rect x="120" y="200" width="160" height="80" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <line x1="200" y1="100" x2="200" y2="370" fill="none" stroke="#999999" stroke-width="1.5" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <text transform="matrix(1 0 0 1 208 115)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">axis</tspan></text>
+    <text transform="matrix(1 0 0 1 222 245)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">side A</tspan></text>
+    <text transform="matrix(1 0 0 1 130 245)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">side B</tspan></text>
+    <text transform="matrix(1 0 0 1 30 405)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">Each side of the axis sweeps its own coil,</tspan></text>
+    <text transform="matrix(1 0 0 1 30 421)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the two half a turn apart, both reaching the axis.</tspan></text>
+    <text transform="matrix(1 0 0 1 430 80)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">Square to the axis, where the sweep starts</tspan></text>
+    <polygon points="600,240 720,240 719.543,229.541 718.177,219.162 715.911,208.942 712.763,198.958" fill="#dce9f5" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <polygon points="600,240 480,240 480.457,250.459 481.823,260.838 484.089,271.058 487.237,281.042" fill="#dce9f5" stroke="#1f6fb2" stroke-width="3" stroke-miterlimit="10"/>
+    <circle cx="600" cy="240" r="4" fill="#000000"/>
+    <line x1="600" y1="246" x2="600" y2="288" fill="none" stroke="#555555" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 505 304)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">axis: the wedges meet here alone</tspan></text>
+    <text transform="matrix(1 0 0 1 650 170)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">side A&apos;s coil</tspan></text>
+    <text transform="matrix(1 0 0 1 450 215)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">side B&apos;s coil</tspan></text>
+    <text transform="matrix(1 0 0 1 430 405)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">Near the start each side has turned only a little way:</tspan></text>
+    <text transform="matrix(1 0 0 1 430 421)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">two thin wedges that meet at the axis alone, so the</tspan></text>
+    <text transform="matrix(1 0 0 1 430 437)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">sweep is pinched to a line there and is not a solid.</tspan></text>
+  </g>
+</svg>
