@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="400" viewBox="0 0 720 400">
+  <title>crossing-derivative</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+    <rect x="80" y="270" width="280" height="14" fill="#f0f0f0"/>
+    <text transform="matrix(1 0 0 1 86 304)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">G1 face (z = 0)</tspan></text>
+    <line x1="80" y1="130" x2="360" y2="270" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="360" y1="270" x2="640" y2="270" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 80 118)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">cross curve past the edge (outside the network)</tspan></text>
+    <text transform="matrix(1 0 0 1 544.8 304)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">piece inside (the surface)</tspan></text>
+    <circle cx="360" cy="270" r="5" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 160 326)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">crossing on the G1 edge: a corner of the cross curve</tspan></text>
+    <circle cx="276" cy="228" r="4" fill="#000000"/>
+    <circle cx="444" cy="270" r="4" fill="#000000"/>
+    <line x1="276" y1="228" x2="444" y2="270" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="5 4"/>
+    <line x1="370" y1="190" x2="358" y2="247" fill="none" stroke="#555555" stroke-width="0.75" stroke-linecap="round" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 374 174)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">before: central difference, s − h to s + h, reads both pieces;</tspan></text>
+    <text transform="matrix(1 0 0 1 374 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">their mean leans 13.3° off the face, refused as leaving it</tspan></text>
+    <circle cx="528" cy="270" r="4" fill="#000000"/>
+    <line x1="486" y1="346" x2="486" y2="274" fill="none" stroke="#555555" stroke-width="0.75" stroke-linecap="round" stroke-miterlimit="10"/>
+    <text transform="matrix(1 0 0 1 330 362)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">after: one-sided, s to s + 2h, the kept piece only: along the face</tspan></text>
+    <text transform="matrix(1 0 0 1 20 36)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">A crossing&apos;s tangent is read from the piece the network keeps</tspan></text>
+  </g>
+</svg>
