@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="330" viewBox="0 0 720 330">
+  <title>branch-point-ends</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="25" y1="130" x2="355" y2="130" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <line x1="190" y1="130" x2="331.15" y2="180.7" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="190" y1="130" x2="48.85" y2="180.7" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path d="M331.15 180.7 L227.64 143.52 C214.466 138.788 208 130 190 130" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path d="M48.85 180.7 L152.36 143.52 C165.534 138.788 172 130 190 130" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <g>
+      <g>
+        <path d="M190 129 L241 129 C241.552 129 242 129.448 242 130 C242 130.552 241.552 131 241 131 L190 131 C189.448 131 189 130.552 189 130 C189 129.448 189.448 129 190 129" fill="#000000"/>
+        <path d="M245 130 L237 134 L237 126 Z" fill="#000000"/>
+      </g>
+    </g>
+    <g>
+      <g>
+        <path d="M190 131 L139 131 C138.448 131 138 130.552 138 130 C138 129.448 138.448 129 139 129 L190 129 C190.552 129 191 129.448 191 130 C191 130.552 190.552 131 190 131" fill="#000000"/>
+        <path d="M135 130 L143 126 L143 134 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle cx="190" cy="130" r="4" fill="#555555"/>
+    <line x1="365" y1="130" x2="695" y2="130" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-dasharray="6 4"/>
+    <line x1="530" y1="130" x2="671.15" y2="180.7" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="530" y1="130" x2="388.85" y2="180.7" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="671.15" y1="180.7" x2="530" y2="130" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <line x1="388.85" y1="180.7" x2="530" y2="130" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <g>
+      <g>
+        <path d="M530.338 129.059 L578.329 146.297 C578.848 146.483 579.118 147.056 578.932 147.576 C578.745 148.096 578.172 148.366 577.652 148.179 L529.662 130.941 C529.142 130.754 528.872 130.182 529.059 129.662 C529.246 129.142 529.818 128.872 530.338 129.059" fill="#000000"/>
+        <path d="M581.755 148.59 L572.874 149.65 L575.578 142.121 Z" fill="#000000"/>
+      </g>
+    </g>
+    <g>
+      <g>
+        <path d="M530.338 130.941 L482.348 148.179 C481.828 148.366 481.255 148.096 481.068 147.576 C480.882 147.056 481.152 146.483 481.671 146.297 L529.662 129.059 C530.182 128.872 530.754 129.142 530.941 129.662 C531.128 130.182 530.858 130.754 530.338 130.941" fill="#000000"/>
+        <path d="M478.245 148.59 L484.422 142.121 L487.126 149.65 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle cx="530" cy="130" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 30 34)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">Pieces split at a branch point on a side of the domain (#25966)</tspan></text>
+    <text transform="matrix(1 0 0 1 40 72)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">Before: both end tangents along the bisector</tspan></text>
+    <text transform="matrix(1 0 0 1 380 72)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">After: each end tangent along its branch</tspan></text>
+    <text transform="matrix(1 0 0 1 150 116)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">branch point</tspan></text>
+    <text transform="matrix(1 0 0 1 250 124)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">end tangents</tspan></text>
+    <text transform="matrix(1 0 0 1 380 124)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">side of the round&apos;s domain (its seam)</tspan></text>
+    <text transform="matrix(1 0 0 1 205 205)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">exact branch, traced piece on it</tspan></text>
+    <text transform="matrix(1 0 0 1 40 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">The exact branches are the null lines of II1 - II2 in the common tangent plane. The far half of the X</tspan></text>
+    <text transform="matrix(1 0 0 1 40 268)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">lies outside the round&apos;s domain, so the trace turned from one branch onto the other at the branch point and</tspan></text>
+    <text transform="matrix(1 0 0 1 40 286)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">kept one tangent there: both pieces hooked onto the bisector at their ends. The edges then read as tangent,</tspan></text>
+    <text transform="matrix(1 0 0 1 40 304)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">and the boolean joined them into one edge with a corner.</tspan></text>
+  </g>
+</svg>
