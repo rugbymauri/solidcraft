@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="900" viewBox="0 0 800 900">
+  <title>notch-section</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+    <polygon points="420,830 420,770 348,770 348,170 360,170 360,110 364.11,110.07 368.22,110.28 372.32,110.63 376.41,111.13 380.48,111.76 384.52,112.53 388.53,113.44 392.51,114.49 396.45,115.67 400.35,116.99 404.2,118.44 408,120.02 408,710 480,710 480,830" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="348,170 360,170 360,110 348,110" fill="#dce9f5" stroke="#555555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+    <polyline points="420,230 419.49,222.17 417.96,214.47 415.43,207.04 411.96,200 407.6,193.47 402.43,187.57 396.53,182.4 390,178.04 382.96,174.57 375.53,172.04 367.83,170.51 360,170 360,110" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+    <line x1="420" y1="770" x2="420" y2="230" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+    <line x1="312" y1="110" x2="348" y2="110" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+    <circle cx="360" cy="170" r="5" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">Section x = 0 through the notch, round and shelled wall</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">cylinder r 1.5, round 0.3, notch 0.36 wide from z = 2.5, wall 0.15, top open (mm)</tspan></text>
+    <text transform="matrix(1 0 0 1 560 90)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">open top, z = 4</tspan></text>
+    <line x1="555" y1="85" x2="376" y2="108" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 148)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">round (radius 0.3)</tspan></text>
+    <line x1="555" y1="143" x2="398" y2="126" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 290)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">built wall (blue outline)</tspan></text>
+    <line x1="555" y1="285" x2="380" y2="285" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 430)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">notch inner wall, y = 1.32</tspan></text>
+    <line x1="555" y1="425" x2="411" y2="425" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 662)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">notch floor, z = 2.5</tspan></text>
+    <line x1="555" y1="657" x2="448" y2="708" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 20 114)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">sliver left open: 0.0016 mm³</tspan></text>
+    <text transform="matrix(1 0 0 1 20 132)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">over the notch&apos;s width</tspan></text>
+    <line x1="205" y1="110" x2="345" y2="138" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 20 188)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">edge shared by the inset round</tspan></text>
+    <text transform="matrix(1 0 0 1 20 206)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">and the step up to the open top</tspan></text>
+    <line x1="225" y1="196" x2="353" y2="172" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 20 330)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">inset notch wall, y = 1.17,</tspan></text>
+    <text transform="matrix(1 0 0 1 20 348)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">runs on past the inset round</tspan></text>
+    <line x1="205" y1="338" x2="345" y2="338" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 214)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">inset round (radius 0.15), dashed:</tspan></text>
+    <text transform="matrix(1 0 0 1 560 230)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">where it would end without the notch</tspan></text>
+    <line x1="555" y1="214" x2="415.655" y2="201.234" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 560 514)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">bore r 1.35 without the notch, dashed</tspan></text>
+    <line x1="555" y1="510" x2="423" y2="510" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 20 800)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">inset notch floor, z = 2.35</tspan></text>
+    <line x1="190" y1="795" x2="380" y2="773" fill="none" stroke="#000000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 30 870)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">Scale: 1 mm = 400 pt. Hollow to the left of the blue outline, the wall in grey.</tspan></text>
+  </g>
+</svg>
